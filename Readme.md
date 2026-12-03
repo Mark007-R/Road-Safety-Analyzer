@@ -21,9 +21,14 @@ Ideal for **researchers, policymakers, transport planners, and road safety analy
 ## 📂 Project Structure
 
 ```
-India_Road_Accidents_Analysis/
+Road-Safety-Analyzer/
 │
-├── app.py
+├── app.py              # main Streamlit app
+├── app1.py             # earlier version of the app
+├── ui_chrome.py        # styling specific to this dashboard
+├── ui_theme.py         # shared portfolio theme
+├── .streamlit/
+│   └── config.toml
 ├── data/
 │   ├── dataset1.csv
 │   ├── dataset2.csv
@@ -44,11 +49,9 @@ India_Road_Accidents_Analysis/
 
 ## 📥 Dataset Setup
 
-**Note:** Large datasets (>100MB) are not included.  
+The six CSV files (`data/dataset1.csv` to `dataset6.csv`, about 1 MB in total) are included in the repository, so the app runs straight after cloning.
 
-1. Create a `data/` folder in the project root.  
-2. Place CSV files there: `dataset1.csv` to `dataset6.csv`.  
-3. Recommended sources:  
+To use your own data, replace those files with CSVs that have the same columns. Recommended sources:  
    - [India Open Government Data](https://data.gov.in)  
    - Other verified accident statistics sources  
 
@@ -60,8 +63,8 @@ India_Road_Accidents_Analysis/
 
 ```bash
 # Clone repository
-git clone https://github.com/<your-username>/India_Road_Accidents_Analysis.git
-cd India_Road_Accidents_Analysis
+git clone https://github.com/Mark007-R/Road-Safety-Analyzer.git
+cd Road-Safety-Analyzer
 
 # Create virtual environment
 python -m venv venv
